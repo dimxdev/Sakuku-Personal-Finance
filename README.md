@@ -7,6 +7,15 @@ SakuKu adalah prototipe aplikasi keuangan pribadi bergaya mobile yang dirancang 
 
 ---
 
+## Tampilan
+
+<p align="center">
+  <img src="docs/screenshots/sakuku-1.webp" width="100%" alt="SakuKu" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/sakuku-2.webp" width="49%" alt="SakuKu" />
+</p>
+
 ## 🚀 Fitur Utama
 
 | Fitur | Deskripsi |
